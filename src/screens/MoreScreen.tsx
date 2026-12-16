@@ -15,7 +15,8 @@
 //                          voice commands, vibrate — phase 5 block B); the Experimenten switch
 //                          (phase 5 block D) went on 8 nov 2026: nothing read it any more since 13Q
 //   "Recepten & delen"     "Deel je nieuwe recepten" (unsent badge), Controleer mijn recepten,
-//                          Woordenboek (counts → '/more/dictionary', phase 5 A-bis.6)
+//                          Woordenboek (counts → '/more/dictionary', phase 5 A-bis.6), and under the
+//                          rows the button "Deel deze app" (<AppShareButton/>)
 //   — Opslag & back-up —   one row → '/more/storage'
 //   "Hulp & over"          Feedback voor Stijn (sheet, 6A.7), ☕ Steun dit project (bunq link),
 //                          "Links openen in de app" (sheet with the steps per phone, 13B),
@@ -35,6 +36,7 @@ import { useEffect, useRef, useState } from 'preact/hooks';
 import { badgesEnabled, loadBadgeSettings, setBadgesEnabled, syncCatalogIfNeeded } from '@/badges';
 import { confettiEnabled, loadCelebrateSettings, setConfettiEnabled } from '@/celebrate';
 import { appInfo, isIOS } from '@/components/AppInfo';
+import { AppShareButton } from '@/components/AppShareButton';
 import { browserLabel, OpenInChrome } from '@/components/BrowserNotice';
 import { FoldHead } from '@/components/FoldHead';
 import { Header, chooseLang } from '@/components/Header';
@@ -718,6 +720,7 @@ export function MoreScreen() {
                 editable, "Fuseer met bestaand", "Opruimen"). */}
             <MenuRow label={t('more.dictionary')} sub={`${t('more.dictCounts', { builtin, own: own.length })} · ${t('more.dictHint')}`} to="/more/dictionary" />
           </div>
+          <AppShareButton />
         </Group>
 
         {/* "Opslag & back-up" is one row between the groups, not a group: a group with a single row

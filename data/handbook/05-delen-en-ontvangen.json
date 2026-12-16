@@ -41,6 +41,40 @@
       }
     },
     {
+      "id": "delen-en-ontvangen.app-delen",
+      "title": { "nl": "Deze app met iemand delen", "en": "Share this app with someone" },
+      "what": {
+        "nl": "Je stuurt iemand de link naar de app, met één zin uitleg erbij.",
+        "en": "You send someone the link to the app, with one sentence about it."
+      },
+      "where": {
+        "nl": [
+          "Tik onderaan op **Meer**.",
+          "Tik onder **Recepten & delen** op **Deel deze app**.",
+          "Kies WhatsApp of een andere app."
+        ],
+        "en": [
+          "Tap **More** at the bottom.",
+          "Tap **Share this app** under **Recipes & sharing**.",
+          "Choose WhatsApp or another app."
+        ]
+      },
+      "see": {
+        "nl": "Het deelmenu van je telefoon opent. Heeft je toestel geen deelmenu, dan is het bericht gekopieerd en kun je het zelf plakken.",
+        "en": "Your phone's share menu opens. If your device has no share menu, the message has been copied and you can paste it yourself."
+      },
+      "know": {
+        "nl": "De ander krijgt een eigen app met alle klassiekers. Jouw recepten, weekplan en notities gaan niet mee.",
+        "en": "The other person gets an app of their own with all the classics. Your recipes, week plan and notes do not go along."
+      },
+      "route": "/more",
+      "platform": "all",
+      "keywords": {
+        "nl": ["app delen", "app sturen", "link naar de app", "adres", "vriend", "doorsturen"],
+        "en": ["share app", "send app", "link to the app", "address", "friend", "pass on"]
+      }
+    },
+    {
       "id": "delen-en-ontvangen.recept-delen",
       "title": { "nl": "Een recept delen", "en": "Share a recipe" },
       "what": {

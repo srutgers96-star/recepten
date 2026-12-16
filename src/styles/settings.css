@@ -974,16 +974,19 @@ textarea.input.member-card-raw {
 
 /* ---------- Phase 6 (6A.7): "☕ Steun dit project" + the feedback sheet ---------- */
 
-.donate {
+.donate,
+.share-app {
   margin: 14px 0 6px;
 }
 
-.donate .btn {
+.donate .btn,
+.share-app .btn {
   width: 100%;
   min-height: 44px;
 }
 
-.donate p {
+.donate p,
+.share-app p {
   margin: 6px 2px 0;
 }
 

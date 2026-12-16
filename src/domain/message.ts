@@ -127,6 +127,18 @@ export function buildFileHintMessage(lang: 'nl' | 'en'): string {
     : "Het bestand hierboven is voor Rutgers' Recepten. Android: houd het ingedrukt → Delen → Rutgers' Recepten. iPhone: bewaar het in Bestanden en kies het in de app onder In & uit → Kies bestand.";
 }
 
+/**
+ * "Deel deze app": what it is in one sentence, how to get it, and the address of the app alone on the last line. No promise that
+ * the link opens an installed app (CLAUDE.md invariant 5).
+ */
+export function buildAppShareMessage(i: { url: string; lang: 'nl' | 'en' }): string {
+  const head =
+    i.lang === 'en'
+      ? `🍲 ${APP_NAME.en}: our family cookbook as a free app, with a week plan and a shopping list. Open the link and put the app on your phone:`
+      : `🍲 ${APP_NAME.nl}: ons familiekookboek als gratis app, met weekplan en boodschappenlijst. Open de link en zet de app op je telefoon:`;
+  return [head, i.url.trim()].join('\n');
+}
+
 /** The "Open in Rutgers' Recepten (…)" line in the sender's language, for messages built elsewhere. */
 export function openLine(lang: 'nl' | 'en'): string {
   return OPEN_LINE[lang === 'en' ? 'en' : 'nl'];

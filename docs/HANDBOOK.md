@@ -2563,6 +2563,28 @@ Almost everywhere three buttons sit side by side: share, copy and **Show QR**. W
 
 The receiver needs the app to keep anything. For people without the app, a recipe has **Share as text**.
 
+### Share this app with someone
+
+#### What it does
+
+You send someone the link to the app, with one sentence about it.
+
+#### Where you tap
+
+1. Tap **More** at the bottom.
+2. Tap **Share this app** under **Recipes & sharing**.
+3. Choose WhatsApp or another app.
+
+#### What you then see
+
+Your phone's share menu opens. If your device has no share menu, the message has been copied and you can paste it yourself.
+
+#### Good to know
+
+The other person gets an app of their own with all the classics. Your recipes, week plan and notes do not go along.
+
+(`#/more`)
+
 ### Share a recipe
 
 #### What it does

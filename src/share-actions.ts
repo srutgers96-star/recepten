@@ -37,6 +37,18 @@ export async function copyText(text: string): Promise<{ ok: boolean; error?: str
   }
 }
 
+/**
+ * One button for both: the share sheet, or the clipboard where there is none or it refuses. Unlike shareText it never leaves
+ * the app for WhatsApp's web page. Call synchronously in the tap handler; a closed share sheet ('aborted') copies nothing.
+ */
+export async function shareOrCopy(text: string): Promise<'shared' | 'aborted' | 'copied' | 'failed'> {
+  if (typeof navigator.share === 'function') {
+    const { outcome } = await shareText(text);
+    if (outcome === 'shared' || outcome === 'aborted') return outcome;
+  }
+  return (await copyText(text)).ok ? 'copied' : 'failed';
+}
+
 /** Last resort: a plain download link (works in every browser, lands in Downloads). */
 export function downloadBlob(name: string, blob: Blob): void {
   const url = URL.createObjectURL(blob);

@@ -2563,6 +2563,28 @@ Bijna overal staan drie knoppen naast elkaar: delen, kopiëren en **Toon QR**. W
 
 De ontvanger heeft de app nodig om iets te bewaren. Voor mensen zonder de app is er bij een recept **Deel als tekst**.
 
+### Deze app met iemand delen
+
+#### Wat het doet
+
+Je stuurt iemand de link naar de app, met één zin uitleg erbij.
+
+#### Waar je tikt
+
+1. Tik onderaan op **Meer**.
+2. Tik onder **Recepten & delen** op **Deel deze app**.
+3. Kies WhatsApp of een andere app.
+
+#### Wat je dan ziet
+
+Het deelmenu van je telefoon opent. Heeft je toestel geen deelmenu, dan is het bericht gekopieerd en kun je het zelf plakken.
+
+#### Goed om te weten
+
+De ander krijgt een eigen app met alle klassiekers. Jouw recepten, weekplan en notities gaan niet mee.
+
+(`#/more`)
+
 ### Een recept delen
 
 #### Wat het doet

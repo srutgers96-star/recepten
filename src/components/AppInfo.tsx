@@ -12,6 +12,9 @@ function safe(read: () => string, fallback: string): string {
   }
 }
 
+/** Where links go that must open for everyone. */
+export const SHARE_URL = 'https://srutgers96-star.github.io/recepten/';
+
 export const appInfo = {
   channel: safe(() => __APP_CHANNEL__, 'dev'),
   version: safe(() => __APP_VERSION__, '0.0.0'),
@@ -21,6 +24,8 @@ export const appInfo = {
   get appUrl(): string {
     return location.origin + import.meta.env.BASE_URL;
   },
+  /** The address of the app itself, for "Deel deze app": the one meant for everybody, also from the test channel. */
+  inviteUrl: SHARE_URL,
 };
 
 export const isNextChannel = appInfo.channel === 'next';

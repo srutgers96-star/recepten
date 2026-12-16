@@ -21,6 +21,7 @@ export const settings: Dict = {
   // Phase 6 (docs/phase-6-spec.md 6A.5): "Stuur nieuwe naar …" became "Deel je nieuwe recepten".
   'more.sendNew': { nl: 'Deel je nieuwe recepten', en: 'Share your new recipes' },
   'more.sendNewHint': { nl: 'Alles nieuws sinds de vorige keer, in één bericht', en: 'Everything new since last time, in one message' },
+  'more.shareApp': { nl: 'Deel deze app', en: 'Share this app' },
   'more.backupDue': { nl: 'back-up nodig', en: 'backup due' },
   // --- Phase 6 (docs/phase-6-spec.md 6A.6): the Meer screen in collapsible groups ---
   'more.group.you': { nl: 'Jij & je huishouden', en: 'You & your household' },
