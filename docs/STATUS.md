@@ -4,7 +4,7 @@ Lees dit eerst in een nieuwe Claude Code-sessie, samen met CLAUDE.md (invariante
 Losse ideeën voor later (niet gepland) staan in **docs/IDEAS.md**; eerste idee: voedingswaarden en macro's
 (17 okt). Stijn wil eerst het XP/level-plan (6D) en de rest afmaken.
 
-## Deel deze app (16 dec; branch `deel-app`, nog niet op GitHub)
+## Deel deze app (16 dec; op 17 dec naar `next` en `main`, na een ja van Stijn: "Ja, zet live")
 Stijn: "in de recepten-app mis ik ook trouwens gewoon een deel deze app knop." Gebouwd: **Meer** → **Recepten & delen** → **Deel deze app** (`src/components/AppShareButton.tsx`): één zin plus het adres, via het deelmenu binnen de tik, en anders naar het klembord (`shareOrCopy` in `src/share-actions.ts`). Ook vanuit NEXT het adres van de gewone app (`appInfo.inviteUrl`). Telt niet mee voor badges of XP. Tests: `tests/share-app.test.ts`; in Chrome geprobeerd met en zonder deelmenu. DEVICE-TEST rij 129 (127 en 128 horen bij de live versie). Handboek bij Delen.
 
 ## V1c-10c (Fable, 15 nov): panter — leesbaarheidsronde en het printje scrolt mee op halve snelheid
